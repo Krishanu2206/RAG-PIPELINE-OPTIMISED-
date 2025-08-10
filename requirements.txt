@@ -1,0 +1,11 @@
+python-dotenv
+fastapi
+uvicorn
+pydantic
+pymupdf
+openai>=1.0.0
+numpy
+aiohttp
+beautifulsoup4
+lxml
+langchain-text-splitters>=0.2.0

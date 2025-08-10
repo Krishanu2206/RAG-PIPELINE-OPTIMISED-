@@ -1,0 +1,20 @@
+name: rag-windows
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - aiohttp
+  - python-dotenv
+  - beautifulsoup4
+  - lxml
+  - faiss-cpu
+  - pip:
+      - openai>=1.0.0
+      - fastapi
+      - uvicorn
+      - pydantic
+      - langchain-text-splitters>=0.2.0
+      - pymupdf

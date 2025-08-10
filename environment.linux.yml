@@ -1,0 +1,21 @@
+name: rag-linux
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - aiohttp
+  - python-dotenv
+  - beautifulsoup4
+  - lxml
+  - cudatoolkit=11.8 # Required for FAISS GPU builds
+  - faiss-gpu # Linux GPU build of FAISS
+  - pip:
+      - openai>=1.0.0
+      - fastapi
+      - uvicorn
+      - pydantic
+      - langchain-text-splitters>=0.2.0
+      - pymupdf
